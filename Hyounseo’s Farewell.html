@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hyounseo’s Exit Music</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Gaegu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fdf3e7;--ink:#3b2f4a;--pink:#ffc2d4;--mint:#c4ecd9;--sky:#c3dcff;--lemon:#fff0a8;--lav:#dccbff;--card:#fffdf8;--tape:#f7d9a0aa;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a2236;--ink:#f6ecff;--card:#3a2f4a;--tape:#e3b86a99}}
+:root[data-theme="dark"]{--bg:#2a2236;--ink:#f6ecff;--card:#3a2f4a;--tape:#e3b86a99}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Gaegu,"Comic Sans MS",cursive,sans-serif;font-size:1.25rem;line-height:1.45;overflow-x:hidden;background-image:radial-gradient(circle,#0000000d 1.5px,transparent 1.5px);background-size:22px 22px}
+h1,h2,h3{font-family:"Caveat Brush","Comic Sans MS",cursive;font-weight:400;margin:0;line-height:1}
+section{max-width:980px;margin:0 auto;padding:56px 18px}
+h2{font-size:clamp(2.2rem,7vw,3.4rem);transform:rotate(-1.5deg);display:inline-block;background:var(--lemon);color:#3b2f4a;padding:4px 16px;box-shadow:3px 3px 0 #3b2f4a}
+.sub{margin:14px 0 26px;max-width:60ch}
+button,.btn{font:inherit;font-weight:700;color:#3b2f4a;background:var(--pink);border:3px solid #3b2f4a;border-radius:14px;padding:8px 18px;cursor:pointer;box-shadow:3px 3px 0 #3b2f4a;transition:transform .1s,box-shadow .1s}
+button:hover,.btn:hover{transform:translate(-1px,-1px) rotate(-1deg)}button:active{transform:translate(3px,3px);box-shadow:0 0 0}
+:focus-visible{outline:3px dashed var(--ink);outline-offset:3px}
+.hero{min-height:92vh;display:grid;place-items:center;text-align:center;position:relative}
+.hero h1{font-size:clamp(3.4rem,15vw,8rem);transform:rotate(-2deg);text-shadow:4px 4px 0 var(--pink)}
+.hero p{max-width:34ch;margin:18px auto}
+.stk{position:absolute;font-size:3rem;animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px) rotate(8deg)}}
+.row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.pol{background:#fff;color:#3b2f4a;padding:10px 10px 14px;width:min(100%,230px);box-shadow:0 6px 14px #0003;position:relative;cursor:pointer;text-align:center}
+.pol:nth-child(odd){transform:rotate(-3deg)}.pol:nth-child(even){transform:rotate(2.5deg)}
+.pol::before{content:"";position:absolute;top:-12px;left:50%;width:70px;height:24px;margin-left:-35px;background:var(--tape);transform:rotate(-4deg)}
+.pol .ph{height:190px;background:var(--c,var(--sky));display:grid;place-items:center;font-size:3.2rem;overflow:hidden}
+.pol .ph img{width:100%;height:100%;object-fit:cover}
+.pol b{display:block;margin-top:8px;font-size:1.1rem}
+.pol small{opacity:.7;font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.note{background:var(--c,var(--mint));color:#3b2f4a;padding:16px;border-radius:4px;box-shadow:4px 5px 0 #3b2f4a33;transform:rotate(var(--r,0deg))}
+.note h3{font-size:1.6rem;margin-bottom:6px}
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;margin-top:24px}
+form{display:grid;gap:10px;max-width:520px}
+input,textarea,select{font:inherit;color:#3b2f4a;background:#fff;border:3px solid #3b2f4a;border-radius:12px;padding:8px 12px;width:100%}
+.player{background:var(--card);border:3px solid #3b2f4a;border-radius:20px;padding:20px;box-shadow:6px 6px 0 #3b2f4a}
+.now{font-family:"Caveat Brush",cursive;font-size:1.9rem;margin:10px 0}
+.ctl{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+.disc{display:inline-block;animation:spin 3s linear infinite;animation-play-state:paused}.playing .disc{animation-play-state:running}
+@keyframes spin{to{transform:rotate(360deg)}}
+ol.tl{columns:2 260px;padding-left:1.6rem;margin:14px 0 0}ol.tl li{cursor:pointer;padding:2px 0}ol.tl li.on{font-weight:700;background:var(--lemon);color:#3b2f4a}ol.tl li.no{opacity:.65}
+.hint{font-size:1.05rem;opacity:.85}
+.fin{text-align:center;padding-bottom:110px}
+#night{position:fixed;inset:0;background:#120d24;color:#fff;z-index:50;display:none;place-items:center;text-align:center;padding:30px}
+#night.on{display:grid}#night h2{background:none;box-shadow:none;color:#fff;transform:none;display:block;font-size:clamp(2rem,7vw,3.4rem);margin-bottom:16px}
+#night p{max-width:36ch;margin:10px auto;opacity:0;transition:opacity 1.6s}#night p.show{opacity:1}
+#night .x{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:14px}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:60;width:100%;height:100%}
+#toast{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:#3b2f4a;color:#fff;padding:10px 18px;border-radius:30px;z-index:70;display:none}
+.sec{display:inline-block;font-size:1.7rem;cursor:pointer;user-select:none;background:none;border:0;box-shadow:none;padding:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+<span class="stk" style="left:8%;top:14%">🎀</span><span class="stk" style="right:9%;top:20%;animation-delay:-1s">⭐</span><span class="stk" style="left:12%;bottom:14%;animation-delay:-2s">🍓</span><span class="stk" style="right:12%;bottom:12%;animation-delay:-.5s">💌</span>
+<div>
+<h1>Hyounseo<br>is leaving.</h1>
+<p>Surprise! This is a goodbye party. Please act normal. (Nobody will.)</p>
+<div class="row"><button id="boom">Press for confetti 🎉</button><a class="btn" href="#music" style="text-decoration:none">Go to the playlist</a></div>
+</div>
+</header>
+
+<section id="memories">
+<h2>The chaos archive</h2>
+<p class="sub">Tap any polaroid to swap in a real photo of us being idiots. The captions are suggestions. The evidence is yours.</p>
+<div class="row" id="pols"></div>
+</section>
+
+<section id="awards">
+<h2>Friendship awards</h2>
+<p class="sub">Voted on by absolutely nobody. Final and unappealable.</p>
+<div class="grid" id="awardsGrid"></div>
+</section>
+
+<section id="missed">
+<h2>Things we will miss</h2>
+<div class="grid" style="margin-top:24px" id="miss"></div>
+<p class="hint" style="margin-top:20px">Psst… there’s a tiny sticker hiding somewhere on this page. Click it five times. <span class="sec" id="secret" role="button" tabindex="0" aria-label="tiny secret sticker">🐞</span></p>
+</section>
+
+<section id="msgs">
+<h2>Messages from the gang</h2>
+<p class="sub">Leave a note for Hyounseo. Embarrassing stories are strongly encouraged. Notes save on this device.</p>
+<form id="mf"><input id="mn" placeholder="Your name" maxlength="30" required><textarea id="mt" rows="3" placeholder="Your message" maxlength="300" required></textarea><button type="submit">Stick it on the wall 📌</button></form>
+<div class="wall" id="wall"></div>
+</section>
+
+<section id="music">
+<h2>Hyounseo’s Exit Music</h2>
+<p class="sub">Warning: this playlist may cause uncontrollable dancing, random crying, flashbacks, and an unreasonable amount of missing us. Proceed at your own risk.</p>
+<div class="player" id="pl">
+<div class="now"><span class="disc">💿</span> <span id="nowt">Pick a song</span></div>
+<select id="sel" aria-label="Choose a song"></select>
+<div class="ctl"><button id="prev" aria-label="Previous">⏮</button><button id="pp">▶ Play</button><button id="next" aria-label="Next">⏭</button></div>
+<audio id="au" preload="none"></audio>
+<div class="ctl"><label class="btn" for="up" style="background:var(--mint)">➕ Add songs</label><input id="up" type="file" accept="audio/*" multiple hidden><button id="att" style="background:var(--sky)">🔗 Attach MP3 to selected song</button><input id="up1" type="file" accept="audio/*" hidden></div>
+<p class="hint" id="msg">Songs with a 🔇 have no audio yet. Add your MP3s: pick several at once with “Add songs”, or attach one to a title from the list. Files stay on your device and aren’t uploaded.</p>
+<ol class="tl" id="tl"></ol>
+</div>
+</section>
+
+<section class="fin">
+<h2>One more thing…</h2>
+<p class="sub" style="margin-left:auto;margin-right:auto">Only press this when everyone’s ready.</p>
+<button id="last" style="font-size:1.6rem;background:var(--lav)">One last thing… 💌</button>
+</section>
+
+<div id="night"><button class="x" id="close">Close ✕</button><div><h2>Dear Hyounseo,</h2>
+<p>You walked into our lives and made every ordinary day louder, funnier and a little less sensible.</p>
+<p>New city, new chapter, same group chat. You don’t get to leave that.</p>
+<p>Go be brilliant. Come back and tell us everything.</p>
+<p><b>Different places, same idiots. We love you, Hyounseo! 💗</b></p></div></div>
+<canvas id="cv"></canvas><div id="toast"></div>
+
+<script>
+const $=s=>document.querySelector(s);
+const toast=t=>{const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display='none',2600)};
+/* confetti */
+const cv=$('#cv'),cx=cv.getContext('2d');let ps=[],raf=0;
+function size(){cv.width=innerWidth;cv.height=innerHeight}size();addEventListener('resize',size);
+function boom(n=160){const cols=['#ff8fb1','#ffd966','#8fd8b5','#8fb8ff','#c3a6ff'];
+for(let i=0;i<n;i++)ps.push({x:innerWidth/2+(Math.random()-.5)*200,y:innerHeight*.55,vx:(Math.random()-.5)*16,vy:-Math.random()*17-4,s:6+Math.random()*8,c:cols[i%5],r:Math.random()*6,l:160+Math.random()*60});
+if(!raf)raf=requestAnimationFrame(tick)}
+function tick(){cx.clearRect(0,0,cv.width,cv.height);ps=ps.filter(p=>p.l-->0);
+ps.forEach(p=>{p.vy+=.35;p.x+=p.vx;p.y+=p.vy;p.r+=.2;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);cx.restore()});
+raf=ps.length?requestAnimationFrame(tick):0}
+$('#boom').onclick=()=>{boom();toast('Surprise!! 🎉 (Hyounseo, act shocked.)')};
+/* memories */
+const caps=[['The “we’re definitely not lost” trip','🚌','#ffc2d4'],['Peak 3 a.m. snack run','🍜','#fff0a8'],['The photo we all look terrible in','🤪','#c4ecd9'],['That one group selfie, 47 attempts','🤳','#c3dcff'],['Exam week survival squad','📚','#dccbff'],['Dramatic goodbye hug rehearsal','🫂','#ffd9b8']];
+caps.forEach(([t,e,c],i)=>{const d=document.createElement('div');d.className='pol';d.tabIndex=0;d.setAttribute('role','button');
+d.innerHTML=`<div class="ph" style="--c:${c}">${e}</div><b>${t}</b><small>tap to add photo</small><input type="file" accept="image/*" hidden>`;
+const f=d.querySelector('input');d.onclick=ev=>{if(ev.target!==f)f.click()};d.onkeydown=e=>{if(e.key==='Enter')f.click()};
+f.onchange=()=>{const x=f.files[0];if(!x)return;const r=new FileReader();r.onload=()=>{d.querySelector('.ph').innerHTML=`<img alt="" src="${r.result}">`};r.readAsDataURL(x)};
+$('#pols').appendChild(d)});
+/* awards + miss */
+const aw=[['Professional Yapper','🏆','Could talk through a fire drill.'],['Most Likely to Be “5 Mins Away”','⏰','Has been 5 minutes away since 2023.'],['Drama Queen of the Year','👑','Gasped at a bread price.'],['Snack Thief','🍪','Denies everything. Has crumbs.'],['Main Character Syndrome','🎬','Walks like there’s a soundtrack.'],['Group Chat MVP','💬','Replies at 4 a.m. with no context.']];
+const cs=['--pink','--mint','--lemon','--sky','--lav','--pink'];
+aw.forEach(([t,e,d],i)=>{const n=document.createElement('div');n.className='note';n.style.setProperty('--c',`var(${cs[i]})`);n.style.setProperty('--r',(i%2?1.5:-1.5)+'deg');n.innerHTML=`<h3>${e} ${t}</h3>${d}`;$('#awardsGrid').appendChild(n)});
+['The laugh that gets us all kicked out','Being told “one last episode”','Your unsolicited life advice','The dramatic voice notes','Having someone to blame','Your terrible taste in jokes (we loved it)'].forEach((t,i)=>{const n=document.createElement('div');n.className='note';n.style.setProperty('--c',`var(${cs[(i+2)%5]})`);n.style.setProperty('--r',(i%2?-1:1.2)+'deg');n.textContent=t;$('#miss').appendChild(n)});
+let sc=0;const sk=()=>{if(++sc>=5){sc=0;boom(220);toast('🐞 Secret: Hyounseo owes everyone one (1) dramatic hug.')}};$('#secret').onclick=sk;$('#secret').onkeydown=e=>{if(e.key==='Enter')sk()};
+/* messages */
+const KEY='hyounseo-msgs';let ms=[];try{ms=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){}
+if(!ms.length)ms=[{n:'The Group Chat',t:'Replace these samples with real messages. Add the funniest memory you have. 😭'},{n:'Your Biggest Fan',t:'You can’t leave. Who will laugh at my jokes?'}];
+function draw(){const w=$('#wall');w.innerHTML='';ms.forEach((m,i)=>{const n=document.createElement('div');n.className='note';n.style.setProperty('--c',`var(${cs[i%5]})`);n.style.setProperty('--r',((i%3)-1)*1.6+'deg');const h=document.createElement('h3');h.textContent=m.n;n.append(h,document.createTextNode(m.t));w.appendChild(n)})}
+draw();
+$('#mf').onsubmit=e=>{e.preventDefault();ms.unshift({n:$('#mn').value.trim(),t:$('#mt').value.trim()});try{localStorage.setItem(KEY,JSON.stringify(ms))}catch(x){}draw();e.target.reset();boom(60);toast('Pinned! 📌')};
+/* playlist */
+const names=[['Yaaron','KK'],['See You Again','Wiz Khalifa ft. Charlie Puth'],['Long Live','Taylor Swift'],['Tera Yaar Hoon Main','Arijit Singh'],['Night Changes','One Direction'],['Count on Me','Bruno Mars'],['Señorita','Farhan Akhtar, Hrithik Roshan & Abhay Deol'],['What Makes You Beautiful','One Direction'],['Ilahi','Arijit Singh'],['Happy','Pharrell Williams'],['Badtameez Dil','Benny Dayal & Shefali Alvares'],['Girls Just Want to Have Fun','Cyndi Lauper'],['London Thumakda','Labh Janjua, Sonu Kakkar & Neha Kakkar'],['Uptown Funk','Mark Ronson ft. Bruno Mars'],['Kala Chashma','Amar Arshi, Badshah & Neha Kakkar'],['Levitating','Dua Lipa'],['Atrangi Yaari','Amitabh Bachchan & Farhan Akhtar'],['Photograph','Ed Sheeran'],['Good Riddance (Time of Your Life)','Green Day'],['Aashayein','KK']];
+const tr=names.map(([t,a])=>({t,a,src:''}));let cur=0;const au=$('#au');
+function label(x,i){return `${x.src?'🎵':'🔇'} ${i+1}. ${x.t}${x.a?' – '+x.a:''}`}
+function render(){const s=$('#sel'),l=$('#tl');s.innerHTML='';l.innerHTML='';
+tr.forEach((x,i)=>{const o=new Option(label(x,i),i);s.add(o);const li=document.createElement('li');li.textContent=(x.src?'':'🔇 ')+x.t+(x.a?' – '+x.a:'');li.className=(i===cur?'on ':'')+(x.src?'':'no');li.value=i+1;li.onclick=()=>go(i,true);l.appendChild(li)});s.value=cur;
+const x=tr[cur];$('#nowt').textContent=x.t+(x.a?' – '+x.a:'')}
+function go(i,play){cur=(i+tr.length)%tr.length;const x=tr[cur];render();
+if(x.src){au.src=x.src;if(play)au.play().catch(()=>toast('Tap play to start'))}else{au.pause();au.removeAttribute('src');setP(false);if(play)toast('No audio for this one yet. Use “Attach MP3”.')}}
+function setP(b){$('#pl').classList.toggle('playing',b);$('#pp').textContent=b?'⏸ Pause':'▶ Play'}
+au.onplay=()=>setP(true);au.onpause=()=>setP(false);
+au.onended=()=>step(1);
+function step(d){let n=cur;for(let k=0;k<tr.length;k++){n=(n+d+tr.length)%tr.length;if(tr[n].src){go(n,true);return}}go(cur+d,false)}
+$('#pp').onclick=()=>{const x=tr[cur];if(!x.src){const n=tr.findIndex(y=>y.src);if(n<0){toast('Add some MP3s first ➕');return}go(n,true);return}au.paused?au.play():au.pause()};
+$('#next').onclick=()=>step(1);$('#prev').onclick=()=>step(-1);
+$('#sel').onchange=e=>go(+e.target.value,true);
+$('#up').onchange=e=>{const fs=[...e.target.files];if(!fs.length)return;const first=tr.length;
+fs.forEach(f=>tr.push({t:f.name.replace(/\.[^.]+$/,''),a:'',src:URL.createObjectURL(f)}));
+render();toast(fs.length+' song'+(fs.length>1?'s':'')+' added 🎶');go(first,true);e.target.value=''};
+$('#att').onclick=()=>$('#up1').click();
+$('#up1').onchange=e=>{const f=e.target.files[0];if(!f)return;tr[cur].src=URL.createObjectURL(f);toast('Attached to “'+tr[cur].t+'” ✅');go(cur,true);e.target.value=''};
+render();
+/* finale */
+$('#last').onclick=()=>{const n=$('#night');n.classList.add('on');n.querySelectorAll('p').forEach((p,i)=>setTimeout(()=>p.classList.add('show'),700+i*1800));setTimeout(()=>boom(260),700+3*1800)};
+$('#close').onclick=()=>{$('#night').classList.remove('on');$('#night').querySelectorAll('p').forEach(p=>p.classList.remove('show'))};
+</script>
+</body>
+</html>
